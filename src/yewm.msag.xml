@@ -1,0 +1,1087 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>YEWM</ARBGB>
+    <MASTERLANG>T</MASTERLANG>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;1 &amp;2 &amp;3 &amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Stok bulunamadı</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>İş Emri Numarasına Erişilememektedir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Çıktıya ait Form nesnesine erişilemiyor!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Çıktı alabilmeniz için ilgili satırları seçmelisiniz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>İşlem başarısız olmuştur</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Stok türü tahditsiz değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp; tüketilebilir miktar</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp; hedef ambalaj malzemesi hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp; Taşıma birimi hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>İşlem Başarılı</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Hedef ambalaj malzemesiyle kaynak ambalaj malzemesi aynı olamaz.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Depo yeri yanlıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>MM depo değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Taşıma biriminin açık depo görevi vardır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>Taşıma birimi hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>Kalite stok türü transfer edilemez!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>Sıradaki taşıma birimi alınmıştır.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>EWM depo numarası hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>Tablo başarı ile güncellenmiştir.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>Tablo güncellenememiştir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>&amp; üretim siparişi bu EWM depo numarasına ait değildir.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>&amp; kaynak üretim yeri hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>&amp; kaynak depo yeri yanlıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>&amp; kaynak depo yeri &amp; kaynak üretim yerinde bulunmamaktadır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>&amp; hedef depo yeri hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>&amp; hedef depo yeri EWM depo değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>Kullanıcı EWM d.no (&amp;) ile işlem yapılcak EWM d.no (&amp;) aynı değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>&amp; bu malzeme &amp; bu üretim yerinde bulunmamaktadır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>&amp; parti hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>&amp; palet numarası &amp; EWM depoda bulunmaktadır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>&amp; depo yeri MM depo değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>Taşıma birimi boş olamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>Miktar hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>Miktar boş veya 0 olamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>&amp; adreste TB&apos;ye izin verilmiyor!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>Stok türü belirlenemedi!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>Transfer başarıyla gerçekleşmiştir.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>Kullanılabilir miktar yetersizdir! &amp; &gt; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>&amp; adres TB&apos;li çalışmaktadır!.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>040</MSGNR>
+     <TEXT>&amp; zorunlu alandır boş olamaz!.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>041</MSGNR>
+     <TEXT>Üretim siparişi &amp; ve tüketim türü &amp; grubu tüketilememiştir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>042</MSGNR>
+     <TEXT>Üretim siparişi &amp; ve tüketim türü &amp; grubu başarı ile çalışmıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>043</MSGNR>
+     <TEXT>Kaynak depoda ( &amp; ) yeterli stok yoktur ( &amp; ).</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>044</MSGNR>
+     <TEXT>&amp; Taşıma birimi silinmiştir.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>045</MSGNR>
+     <TEXT>UTA&apos;ya transfer tarihi bulunamamıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>046</MSGNR>
+     <TEXT>Çıktı giriş parametreleri eksik!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>047</MSGNR>
+     <TEXT>Karma palet etiketi verilerine erişilemiyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>048</MSGNR>
+     <TEXT>Varil etiketi verilerine erişilemiyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>049</MSGNR>
+     <TEXT>Varil Üst TB etiketi verilerine erişilemiyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>İç Piyasa Palet etiketi verilerine erişilemiyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>İhracat Ürünleri Palet etiketi verilerine erişilemiyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>052</MSGNR>
+     <TEXT>Mal kabul etiketi verilerine erişilemiyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>053</MSGNR>
+     <TEXT>&amp;1 malzemesi &amp;2 üretim siparişinde yoktur!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>054</MSGNR>
+     <TEXT>Toplamaya uygun teslimat mevcut değildir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>055</MSGNR>
+     <TEXT>Girilen malzeme ambalaj malzemesi değildir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>056</MSGNR>
+     <TEXT>Malzemeye ait üretim siparişi bulunamadı</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>057</MSGNR>
+     <TEXT>Kolinin malzemesinin EAN koduna yoktur</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>058</MSGNR>
+     <TEXT>Tüm alanları doldurmanız gerekmektedir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>059</MSGNR>
+     <TEXT>Teslimat numarası girmediniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>060</MSGNR>
+     <TEXT>Karma taşıma birimi girmelisiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>061</MSGNR>
+     <TEXT>Ambalaj malzemesi girmelisiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>062</MSGNR>
+     <TEXT>Kaynak taşıma birimi girmelisiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>063</MSGNR>
+     <TEXT>Girilen taşıma birimine ait stok bulunmamaktadır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>064</MSGNR>
+     <TEXT>Koli barkodu girmelisiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>065</MSGNR>
+     <TEXT>Taşıma birimi adedi girmediniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>066</MSGNR>
+     <TEXT>Taşıma birimi oluşturulurken hata ile karşılaşıldı</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>067</MSGNR>
+     <TEXT>Satır Seçmelisiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>068</MSGNR>
+     <TEXT>Sadece numeric değer girebilirsiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>069</MSGNR>
+     <TEXT>Okutulan taşıma birimi çekme adresinde değildir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>070</MSGNR>
+     <TEXT>&amp;1 Taşıma biriminden &amp;2 teslimata toplama yapılamaz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>071</MSGNR>
+     <TEXT>Karma palete çekme yapılamaz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>072</MSGNR>
+     <TEXT>&amp;1 koli barkodu &amp;2 taşıma birimiyle kayıtlıdır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>073</MSGNR>
+     <TEXT>Koli barkod girişi yapmalısınız</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>074</MSGNR>
+     <TEXT>Üretim Siparişi hatalıdır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>075</MSGNR>
+     <TEXT>&amp;1 alanı sistemde bulunamadı!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>076</MSGNR>
+     <TEXT>Tüm girişleri doldurmalısınız veya alanlar düzenlenebilir olmamalıdır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>077</MSGNR>
+     <TEXT>&amp;1 nolu üretim siparişi için &amp;2 nolu malzeme kullanılamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>078</MSGNR>
+     <TEXT>&amp;1 nolu üretim siparişi için &amp;2 ölçü birimi kullanılamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>079</MSGNR>
+     <TEXT>&amp;1 nolu üretim siparişi için &amp;2 partisi kullanılamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>080</MSGNR>
+     <TEXT>&amp;1 nolu üretim siparişi için &amp;2 tüketim adresi kullanılamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>081</MSGNR>
+     <TEXT>&amp;1 alanı boş bırakılamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>082</MSGNR>
+     <TEXT>Malzemenin palet dönüşümü bulunamamaktadır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>083</MSGNR>
+     <TEXT>Malzemeye ait ölçü dönüşümü bulunamamıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>084</MSGNR>
+     <TEXT>Malzemenin koli dönüşümü bulunamamıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>085</MSGNR>
+     <TEXT>Malzeme EAN ana verisi yanlıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>086</MSGNR>
+     <TEXT>Depo Görevi / Taşıma Emri oluşturulamadı</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>087</MSGNR>
+     <TEXT>HU: &amp;1 taşıma birimi etiketi yazdırılmıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>088</MSGNR>
+     <TEXT>Depo yeri bilgisine ulaşılamıyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>089</MSGNR>
+     <TEXT>&amp;1 nolu palet TB başarıyla yaratıldı.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>090</MSGNR>
+     <TEXT>&amp;1 nolu drum TB, &amp;2 nolu palet TB içinde paketleniyor.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>091</MSGNR>
+     <TEXT>&amp;1 nolu drum TB, &amp;2 nolu palet TB içinde başarıyla paketlendi.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>092</MSGNR>
+     <TEXT>Yazıcı seçmelisiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>093</MSGNR>
+     <TEXT>ERP-UTA ile EWM-UTA eşleşmesi mevcut değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>094</MSGNR>
+     <TEXT>ZEWMT0002 tablosunda eşleşme mevcut değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>095</MSGNR>
+     <TEXT>Proses türü uyarlaması eksiktir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>096</MSGNR>
+     <TEXT>Lütfen giriş parametrelerinizi kontrol ediniz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>097</MSGNR>
+     <TEXT>Girdiğiniz &amp;1 üretim yerinde &amp;2 uta&apos;ya ait eşleşme mevcut değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>098</MSGNR>
+     <TEXT>&amp;1 depo numarası &amp;2 uta bilgisi zewmt0002 tablosunda eksiktir.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>099</MSGNR>
+     <TEXT>&amp;1 depo numarası &amp;2 proses türü uyarlaması eksik!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>100</MSGNR>
+     <TEXT>Girdiğiniz &amp;1 tarih yaratılma tarihinden önce bir depo görevi yoktur!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>101</MSGNR>
+     <TEXT>Girilen parametrelerdeki malzeme bulunamadı</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>102</MSGNR>
+     <TEXT>Depo EWM ile yönetilmemektedir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>103</MSGNR>
+     <TEXT>Hedef UTA sistemde yoktur</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>104</MSGNR>
+     <TEXT>Üretim yeri yanlıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>105</MSGNR>
+     <TEXT>Depo adresi mevcut değildir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>106</MSGNR>
+     <TEXT>&amp;1 depo numarasının muhattabı bulunamamıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>107</MSGNR>
+     <TEXT>&amp;1 malzeme sistemde bulunmamaktadır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>108</MSGNR>
+     <TEXT>&amp; miktarı kadar çekme yapılabilir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>109</MSGNR>
+     <TEXT>Giriş yaptığınız &amp;1 teslimat numarası ewm depoda mevcut değildir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>110</MSGNR>
+     <TEXT>EWM Depo numarasının ERP karşılığı yoktur</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>111</MSGNR>
+     <TEXT>Teslimat numarasını doldurmalısınız</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>112</MSGNR>
+     <TEXT>&amp;1 taşıma birimi &amp;2 EWM depo numarasında bulunmamaktadır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>113</MSGNR>
+     <TEXT>&amp;1 teslimatının çekme işlemleri tamamlanmıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>114</MSGNR>
+     <TEXT>Taşıma Birimi birden fazla malzeme içermektedir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>115</MSGNR>
+     <TEXT>Taşıma birimi miktarı (&amp;1) kalan miktardan (&amp;2) fazladır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>116</MSGNR>
+     <TEXT>&amp; taşıma birimi çekmesi başarı ile tamamlanmıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>117</MSGNR>
+     <TEXT>&amp;1 malzemesinin kalan raf ömrü yeterli değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>118</MSGNR>
+     <TEXT>Uygun veri bulunamamıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>119</MSGNR>
+     <TEXT>Giriş yapılan EWM Depo No &amp;1 ile Üretim Siparişi &amp;2 Depo No farklı!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>120</MSGNR>
+     <TEXT>Toplama için girdiğiniz değer &amp; bu değerden büyük olamaz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>121</MSGNR>
+     <TEXT>&amp;1 TB ile teslimatın malı teslim alanları farklıdır! Hedef TB&apos;yi değiştir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>122</MSGNR>
+     <TEXT>Ambalaj malzeme bilgisine erişilemiyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>123</MSGNR>
+     <TEXT>Teslimat Siparişini Girmelisiniz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>124</MSGNR>
+     <TEXT>Taşıma birimi giriniz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>125</MSGNR>
+     <TEXT>Girdiğiniz taşıma birimine ait malzemelere erişilemiyor!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>126</MSGNR>
+     <TEXT>Bu malzeme belgesine ters kayıt alınamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>127</MSGNR>
+     <TEXT>Mal girişi hedef depo adresi bulunamadı!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>128</MSGNR>
+     <TEXT>Malzeme belgesi üzerinde depo görevi bulunamadı!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>129</MSGNR>
+     <TEXT>İlgili malzeme belgesi EWM depoya ait değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>130</MSGNR>
+     <TEXT>Mal giriş tbsinin &amp; ters kaydı alınamamaktadır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>131</MSGNR>
+     <TEXT>&amp;1 TB&apos;sinin üst TBsi vardır. Üst TBden çıkarılmadan TK alınamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>132</MSGNR>
+     <TEXT>Girilen adres ( &amp;1 ) ( &amp;2 ) depo numarasında bulunamamıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>133</MSGNR>
+     <TEXT>Seçilen depo ( &amp;1 ) üretime ait değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>134</MSGNR>
+     <TEXT>Verilen taşıma birimi (&amp;1) verilen adreste (&amp;2) değildir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>135</MSGNR>
+     <TEXT>İlgili malzemenin ( &amp;1 ) parti ( &amp;2 ) genişletmesi mevcut değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>136</MSGNR>
+     <TEXT>Taşıma birimi ( &amp; ) sistemde mevcut değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>137</MSGNR>
+     <TEXT>Depo görevi&apos;nin Ters kaydı ERP tarafına yansımamıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>138</MSGNR>
+     <TEXT>Girilen Depo yeri ve üretim yeri EWM ilişkili değildir</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>139</MSGNR>
+     <TEXT>Stok bulunamamıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>140</MSGNR>
+     <TEXT>Depo yeri boş olamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>141</MSGNR>
+     <TEXT>Tüm alanlar dolu olmalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>142</MSGNR>
+     <TEXT>Miktar girişinden sonra ENTER yapmalısınız</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>143</MSGNR>
+     <TEXT>İletilen Teslimatın hepsi sistemde mevcut değildir&apos;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>144</MSGNR>
+     <TEXT>Girilen Teslimatlar farklı depo adreslerinde!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>145</MSGNR>
+     <TEXT>Teslimatın toplaması tamamlanmamıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>146</MSGNR>
+     <TEXT>EWM&apos;deki stoklu ve stoksuz ambalaj ağırlığı hesaplanmıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>147</MSGNR>
+     <TEXT>İlgili teslimatlara ait taşıma birimi bulunamamıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>148</MSGNR>
+     <TEXT>Mal giriş malzeme belgesi &amp;1 TB için yaratılamamıştır</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>149</MSGNR>
+     <TEXT>&amp;1 TB&apos;nin EWM&apos;de mal girişi tamamlanamamıştır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>150</MSGNR>
+     <TEXT>ZEWM_T0008 tablosunda &amp; için  bakımı eksik alanlar var</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>151</MSGNR>
+     <TEXT>Bir satır seçiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>152</MSGNR>
+     <TEXT>Adet kısmına sadece rakam girebilirsiniz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>153</MSGNR>
+     <TEXT>&amp;1 adrese kalite stoğu transfer edilemez!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>154</MSGNR>
+     <TEXT>Ters Kayıt için stoğun GR-PROD a transfer edilmesi gerekmektedir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>155</MSGNR>
+     <TEXT>D005 de olmayan stoğun ters kaydı alınamaz&apos;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>156</MSGNR>
+     <TEXT>Girilen &amp;1 adet şurup miktarı &amp;2 adet total miktardan büyük olamaz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>157</MSGNR>
+     <TEXT>Okutulan TB &amp;1 teslimatları ile ilişkilidir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>158</MSGNR>
+     <TEXT>Okutulan &amp;1 stok türü hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>159</MSGNR>
+     <TEXT>Girdiğiniz hedef adres hatalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>160</MSGNR>
+     <TEXT>Hedef depo adresini onaylamadınız! Onaylamak için Entera basın!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>161</MSGNR>
+     <TEXT>Hedef adresi onaylamadan transfer yapamazsınız!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>162</MSGNR>
+     <TEXT>&amp;1 taşıma biriminin Açık depo görevi vardır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>163</MSGNR>
+     <TEXT>Tüm alanları doldurunuz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>164</MSGNR>
+     <TEXT>&amp;1 siparişine ait kalemlere erişilemiyor</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>165</MSGNR>
+     <TEXT>Seçilen satırda miktar değeri boş!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>166</MSGNR>
+     <TEXT>Proses Siparişi Girmelisiniz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>167</MSGNR>
+     <TEXT>Siparişe ait verilere erişilemiyor!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>168</MSGNR>
+     <TEXT>Girdiğiniz &amp;1 sipariş numarası değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>169</MSGNR>
+     <TEXT>Şurup Miktarını kontrol ediniz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>170</MSGNR>
+     <TEXT>Satırları seçmelisiniz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>171</MSGNR>
+     <TEXT>Proses Siparişini Enter ile onaylamanız gerekmektedir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>172</MSGNR>
+     <TEXT>Kullanılabilir stok yeterli değildir!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>173</MSGNR>
+     <TEXT>Girilen adres(&amp;1) ile hedef EWM depo(&amp;2) yeri uyuşmuyor!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>174</MSGNR>
+     <TEXT>(&amp;1) Kullanılabilir miktar yetersizdir! &amp;2 &lt; &amp;3</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>178</MSGNR>
+     <TEXT>&amp;1 kullanıcısı ASRS depo tipinde işlem yapamaz</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>179</MSGNR>
+     <TEXT>Seçilen teslimatların kayıt tarihleri farklı olmamalıdır!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>180</MSGNR>
+     <TEXT>Toplam Miktarı Girmelisiniz!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>T</SPRSL>
+     <ARBGB>YEWM</ARBGB>
+     <MSGNR>181</MSGNR>
+     <TEXT>Giriş yaptığınız değer ambalaj malzemesi değildir!</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>
